@@ -16,7 +16,7 @@ on:
         default: false
 
   schedule:
-    - cron: "0 23 * * 6"
+    - cron: "0 22 * * 6"
 
 jobs:
   build:
@@ -100,7 +100,7 @@ jobs:
         continue-on-error: true
         uses: softprops/action-gh-release@v3
         with:
-          name: OpenWrt Kmod ${{ steps.create_tag.outputs.tag }}
+          name: Kmod ${{ steps.create_tag.outputs.tag }}
           tag_name: ${{ steps.create_tag.outputs.tag }}
           body_path: ${{ env.WORK_DIR }}/CHANGELOG.md
           files: |
