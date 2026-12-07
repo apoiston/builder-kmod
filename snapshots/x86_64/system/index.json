@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "architecture": "x86_64",
+  "packages": {
+    "base-files": "1731~7685ee42dc",
+    "dropbear": "2026.94-r3",
+    "fstools": "2026.11.28~b5f65a44-r1",
+    "fwtool": "2025.10.03~04cd252e-r1",
+    "grub2-bios-setup": "2.16-r1",
+    "kernel": "7.3.8~060b32d7c2e8ea0f7931eb2a2ab3a545-r1",
+    "libc": "1.2.6-r5",
+    "libgcc": "16.2.0-r5",
+    "libpthread": "1.2.6-r5",
+    "librt": "1.2.6-r5",
+    "libxtables": "1.8.10-r3",
+    "mtd": "29",
+    "nu801": "0~f623879a-r1",
+    "procd-ujail": "2026.11.03~fb611687-r3"
+  }
+}
