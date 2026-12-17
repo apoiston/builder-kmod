@@ -1,0 +1,176 @@
+Package: base-files
+Version: 1736~3bff3809f0
+Depends: busybox, fstools, fwtool, jsonfilter, libc, netifd, openwrt-keyring, procd, procd-seccomp, ucode, ucode-mod-digest, ucode-mod-fs, usign
+Provides: base-files-any
+Source: feeds/base/base-files
+License: GPL-2.0
+Section: base
+URL: https://openwrt.org/
+Architecture: x86_64
+Installed-Size: 197946
+Description: This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: dropbear
+Version: 2026.95-r1
+Depends: libc
+Provides: dropbear-any
+Source: feeds/base/network/services/dropbear
+License: MIT
+Section: net
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: x86_64
+Installed-Size: 348444
+Description: A small SSH2 server/client designed for small memory environments.
+
+Package: fstools
+Version: 2026.11.28~b5f65a44-r1
+Depends: libc, ubox
+Provides: fstools-any
+Source: feeds/base/system/fstools
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 43264
+Description: OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2025.10.03~04cd252e-r1
+Depends: libc
+Provides: fwtool-any
+Source: feeds/base/system/fwtool
+License: GPL-2.0
+Section: utils
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 9092
+Description: Utility for appending and extracting firmware metadata and signatures
+
+Package: grub2-bios-setup
+Version: 2.12-r2
+Depends: libc
+Provides: grub2-bios-setup-any
+Source: feeds/base/boot/grub2
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/grub/
+CPE-ID: cpe:/a:gnu:grub2
+Architecture: x86_64
+Installed-Size: 982081
+Description: Set up images to bootable.
+
+Package: kernel
+Version: 7.3.9~674563231f54e6332ad29420b2540dc6-r1
+Depends: libc
+Provides: kernel-any
+Source: feeds/base/kernel/linux
+License: GPL-2.0-only
+Section: sys
+URL: https://www.kernel.org/
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: x86_64
+Installed-Size: 145922
+Description: Virtual kernel package
+
+Package: libc
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 545847
+Description: C library
+
+Package: libgcc1
+Version: 16.2.0-r5
+Provides: libgcc, libgcc-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: https://gcc.gnu.org/
+ABIVersion: 1
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 114723
+Description: GCC support library
+
+Package: libpthread
+Version: 1.2.6-r5
+Depends: libgcc1
+Provides: libpthread-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 1
+Description: POSIX thread library
+
+Package: librt
+Version: 1.2.6-r5
+Depends: libpthread
+Provides: librt-any
+Source: feeds/base/libs/toolchain
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: x86_64
+Installed-Size: 1
+Description: POSIX.1b RealTime extension library
+
+Package: libxtables12
+Version: 1.8.10-r3
+Depends: libc
+Provides: libxtables, libxtables-any
+Source: feeds/base/network/utils/iptables
+License: GPL-2.0
+Section: libs
+URL: https://netfilter.org/
+ABIVersion: 12
+CPE-ID: cpe:/a:netfilter:iptables
+Architecture: x86_64
+Installed-Size: 57532
+Description: IPv4/IPv6 firewall - shared xtables library
+
+Package: mtd
+Version: 30
+Depends: libc, libubox20261127
+Provides: mtd-any
+Source: feeds/base/system/mtd
+License: GPL-2.0+
+Section: utils
+Architecture: x86_64
+Installed-Size: 26986
+Description: This package contains an utility useful to upgrade from other firmware or older OpenWrt releases.
+
+Package: nu801
+Version: 0~f623879a-r1
+Depends: libc
+Provides: nu801-any
+Source: feeds/base/system/gpio-cdev/nu801
+License: GPL-3.0-or-later
+Section: utils
+Maintainer: Christian Lamparter <chunkeey@gmail.com>
+Architecture: x86_64
+Installed-Size: 12889
+Description: This package contains a userspace driver to power the NUMEN Tech. NU801 LED Driver.
+
+Package: procd-ujail
+Version: 2026.12.14~e9c33ebe-r1
+Depends: libblobmsg-json20261127, libc, libubox20261127, libubus20261123, libuci20250120, libudebug
+Provides: procd-ujail-any
+Source: feeds/base/system/procd
+License: GPL-2.0
+Section: base
+Maintainer: John Crispin <john@phrozen.org>
+Architecture: x86_64
+Installed-Size: 187004
+Description: OpenWrt process jail helper
+
